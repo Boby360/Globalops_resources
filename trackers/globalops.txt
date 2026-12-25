@@ -1,0 +1,9 @@
+globalops-trackers 1
+# Trackers (master servers) for Global Operations. One per line: the game's browser asks them for the list of servers, servers report to them.
+# list = port for the browser (TCP), beat = port a server reports to (UDP). on=1: used from the start; on=0: offered, switched off.
+date=2026-12-25
+name=333networks; host=master.333networks.com; list=28900; beat=27900; proto=gamespy0; on=1
+name=Newbies Playground; host=master.newbiesplayground.net; list=28900; beat=27900; proto=gamespy0; on=1
+name=Errorist; host=master.errorist.eu; list=28900; beat=27900; proto=gamespy0; on=1
+name=qtracker; host=master2.qtracker.com; list=28900; beat=27900; proto=gamespy0; on=0
+end
