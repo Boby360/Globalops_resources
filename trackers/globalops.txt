@@ -5,5 +5,13 @@ date=2026-12-25
 name=333networks; host=master.333networks.com; list=28900; beat=27900; proto=gamespy0; on=1
 name=Newbies Playground; host=master.newbiesplayground.net; list=28900; beat=27900; proto=gamespy0; on=1
 name=Errorist; host=master.errorist.eu; list=28900; beat=27900; proto=gamespy0; on=1
+name=OldUnreal; host=master.oldunreal.com; list=28900; beat=27900; proto=gamespy0; on=0
+name=GoneSpy; host=master.gonespy.com; list=28900; beat=27900; proto=gamespy0; on=0
+name=Unreal Archive (Australia); host=master-au.unrealarchive.org; list=28900; beat=27900; proto=gamespy0; on=0
+name=EatSleepUT; host=master.eatsleeput.com; list=28900; beat=27900; proto=gamespy0; on=0
+name=Noccer; host=master.noccer.de; list=28900; beat=27900; proto=gamespy0; on=0
+name=Frag-Net; host=master.frag-net.com; list=28900; beat=27900; proto=gamespy0; on=0
+name=Exsurge; host=master.exsurge.net; list=28900; beat=27900; proto=gamespy0; on=0
+name=Hypercoop; host=master.hypercoop.tk; list=28900; beat=27900; proto=gamespy0; on=0
 name=qtracker; host=master2.qtracker.com; list=28900; beat=27900; proto=gamespy0; on=0
 end
