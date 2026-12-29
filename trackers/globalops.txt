@@ -13,6 +13,7 @@ name=Noccer; host=master.noccer.de; list=28900; beat=27900; proto=gamespy0; on=0
 name=Frag-Net; host=master.frag-net.com; list=28900; beat=27900; proto=gamespy0; on=0
 name=Exsurge; host=master.exsurge.net; list=28900; beat=27900; proto=gamespy0; on=0
 name=Hypercoop; host=master.hypercoop.tk; list=28900; beat=27900; proto=gamespy0; on=0
-name=qtracker; host=master2.qtracker.com; list=28900; beat=27900; proto=gamespy0; on=0
+name=qtracker; host=gsm.qtracker.com; list=28900; beat=27900; proto=gamespy0; on=0
 name=LANCommander Radar; host=master.lancmdr.app; list=28900; beat=27900; proto=gamespy0; on=0
+name=RenWSpy; host=master.renwspy.com; list=28900; beat=27900; proto=gamespy0; on=0
 end
