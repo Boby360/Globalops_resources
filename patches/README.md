@@ -8,6 +8,7 @@
 | 1.2 (April 2002) | official | game and Windows server, Asia | [1.x/gopatch12as.zip](1.x/gopatch12as.zip) (installer) |
 | 2.0 (May 2002) | official | game and Windows server, US | [2.0/glopsus2_0.exe](2.0/glopsus2_0.exe) (installer), [2.0/glopus2_0_2-manual-installer.zip](2.0/glopus2_0_2-manual-installer.zip) (the files, to copy by hand) |
 | 2.1 (May 2002) | official | Windows server only | [2.1/server2-1.zip](2.1/server2-1.zip) |
+| 2.0 base files | official | four files of the original game that every 2.x version needs and the 2.0 update does not have (ltmsg.dll and three animation lists); for players without the 1.0 disc | [2.0/globalops-2.0-base-files.zip](2.0/globalops-2.0-base-files.zip) |
 | 2.0 community | community | the 2.0 program without the disc check, on top of 2.0 | [2.0/globalops-2.0-community.zip](2.0/globalops-2.0-community.zip) |
 | 2.5.1 (2003) | community | animation scripts, sounds and textures; no program files | [2.5.1/glopsus2_5_1.zip](2.5.1/glopsus2_5_1.zip) |
 | 3.5 | community | game, Windows and Linux server | [3.5](3.5) |
@@ -28,6 +29,7 @@
 255e7cb5560cee44fd3762109408d10530455529055d76e3a131b60e5e2765eb  1.x/gopatch12as.zip
 32cb94ee66ef5c1390872e60320fbab68d5507d34538f1910f4d9132d18b3ce8  2.0/glopsus2_0.exe
 532c25f53efa7010ef9b975650d6b41a4848e3b245cb164bba4ec11b50d37256  2.0/glopus2_0_2-manual-installer.zip
+84ebd6bc14e8084ff36c6465f0c7ef0702266b144eec8368f4352404bbd0845c  2.0/globalops-2.0-base-files.zip
 9dd509cc3cbbf0af9cd7d9bdca6145ada0bd49e885553eb334e694825a664111  2.0/globalops-2.0-community.zip
 0588f86570f5e611801fba5b07513732c7664aeb7b09fc70ae3ce0cd4bea7ef4  2.1/server2-1.zip
 6faa32700534fbeb268fa07fce0db0dd40186f2e777b1cb8617f3cb8217aa814  2.5.1/glopsus2_5_1.zip
